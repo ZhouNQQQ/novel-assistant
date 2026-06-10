@@ -1,0 +1,15 @@
+# 忽略 OpenClaw 内部文件
+.openclaw/
+
+# 忽略日记和记忆文件
+memorized_diary/
+memory/
+MEMORY.md*
+*.log
+
+# 忽略下载内容
+downloads/
+mem0-source/
+
+# 忽略打包文件
+*.skill
